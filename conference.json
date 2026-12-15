@@ -211,6 +211,13 @@
   },
   "notices": [
     {
+      "date": "2026-12-15",
+      "text": {
+        "ko": "2월 11일(목) 본 행사 1일차에 뱅큇이 진행됩니다. 홈페이지 등록 탭에서 참가등록을 하실 때 뱅큇 참석 여부를 함께 신청해 주시기 바라며, 뱅큇은 사전에 참석을 신청하신 분에 한해 참석하실 수 있습니다.",
+        "en": "A banquet will be held on Day 1 of the main conference, February 11 (Thu). Please indicate whether you will attend the banquet when registering via the Registration tab. Attendance at the banquet is limited to those who have registered for it in advance."
+      }
+    },
+    {
       "date": "2026-11-30",
       "text": {
         "ko": "본 행사 기간(2월 11일·12일)에는 점심 쿠폰이 제공됩니다. 사전등록은 홈페이지 등록 탭에서 신청하실 수 있습니다.",
@@ -680,8 +687,8 @@
           "kind": "social",
           "tentative": false,
           "note": {
-            "ko": "시간은 추후 안내드립니다.",
-            "en": "Time to be announced."
+            "ko": "시간은 추후 안내드립니다. (사전 참석 신청자에 한해 참석 가능)",
+            "en": "Time to be announced. (Open to registered banquet attendees only.)"
           }
         }
       ]
@@ -839,9 +846,33 @@
       }
     ],
     "privacy_notice": {
-      "ko": "수집 항목: 성명, 소속 기관, 이메일, 참석 구분(참석 일자)\n이용 목적: 참가 등록 확인, 행사 운영 및 안내 연락, 참석 인원 집계, 행사 후 참석 확인·정산 업무\n보유·이용 기간: 행사 종료 및 관련 정산 완료 후 지체 없이 파기합니다.\n동의를 거부하실 수 있으나, 거부하시면 이 양식으로 사전등록을 하실 수 없습니다.\n참가자 명단 게시는 별도의 선택 동의이며, 동의하신 경우 성명과 소속만 이 홈페이지에 공개됩니다(이메일은 공개되지 않습니다).",
-      "en": "Items collected: full name, affiliation, e-mail address, days attending\nPurpose: confirming registration, organizing the event and contacting participants, headcounts, and post-event attendance verification and settlement\nRetention: deleted without delay after the event and related settlement are completed.\nYou may refuse to consent, but then you cannot register with this form.\nListing on the participant list is a separate optional consent; if you agree, only your name and affiliation are shown on this website (e-mail addresses are never shown)."
-    }
+      "ko": "수집 항목: 성명, 소속 기관, 이메일, 참석 구분(참석 일자), 뱅큇 참석 여부\n이용 목적: 참가 등록 확인, 행사 운영 및 안내 연락, 참석·뱅큇 인원 집계, 행사 후 참석 확인·정산 업무\n보유·이용 기간: 행사 종료 및 관련 정산 완료 후 지체 없이 파기합니다.\n동의를 거부하실 수 있으나, 거부하시면 이 양식으로 사전등록을 하실 수 없습니다.\n참가자 명단 게시는 별도의 선택 동의이며, 동의하신 경우 성명과 소속만 이 홈페이지에 공개됩니다(이메일은 공개되지 않습니다).",
+      "en": "Items collected: full name, affiliation, e-mail address, days attending, banquet attendance\nPurpose: confirming registration, organizing the event and contacting participants, conference and banquet headcounts, and post-event attendance verification and settlement\nRetention: deleted without delay after the event and related settlement are completed.\nYou may refuse to consent, but then you cannot register with this form.\nListing on the participant list is a separate optional consent; if you agree, only your name and affiliation are shown on this website (e-mail addresses are never shown)."
+    },
+    "banquet_options": [
+      {
+        "id": "attend",
+        "label": {
+          "ko": "참석 — 2월 11일(목) 본 행사 1일차 뱅큇에 참석합니다",
+          "en": "Attending — I will attend the banquet on Feb 11 (Thu), Day 1"
+        },
+        "note": {
+          "ko": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "not_attend",
+        "label": {
+          "ko": "불참 — 뱅큇에 참석하지 않습니다",
+          "en": "Not attending — I will not attend the banquet"
+        },
+        "note": {
+          "ko": "",
+          "en": ""
+        }
+      }
+    ]
   },
   "participants": [],
   "participants_url": "",
@@ -885,7 +916,7 @@
     "en": "Annual Number Theory Conference 2027 Organizing Committee · Department of Mathematical Sciences, Seoul National University"
   },
   "footer_url": "",
-  "updated": "2026-11-30",
+  "updated": "2026-12-15",
   "sponsors_note": {
     "ko": "",
     "en": ""
