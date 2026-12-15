@@ -896,7 +896,19 @@
       "url": "https://www.nrf.re.kr/"
     }
   ],
-  "contact": [],
+  "contact": [
+    {
+      "name": {
+        "ko": "정기 정수론 학회 2027 조직위원회",
+        "en": "NTC 2027 Organizing Committee"
+      },
+      "role": {
+        "ko": "행사·등록 문의",
+        "en": "General & Registration Inquiries"
+      },
+      "email_enc": "v1:HB9NUVEcQgAHIwoAAFkGGA=="
+    }
+  ],
   "poster": {
     "layout": "program",
     "size": "A2",
